@@ -1,40 +1,63 @@
+:root {
+    --mau-nen-khung: #FFFDE7;
+    --mau-nen-tieu-de: #FFD9E6;
+    --mau-vien: #9E9E9E;
+    --mau-do: #D40000;
+    --mau-xanh: #0033CC;
+}
+
 body {
     margin: 0;
-    padding-top: 20px;
+    padding: 20px 16px;
     font-family: "Times New Roman", serif;
+    box-sizing: border-box;
 }
 
 .khung-tho {
-    width: 640px;
+    max-width: 640px;
+    width: 100%;
     margin: 0 auto;
-    background-color: #FFFDE7;
-    border: 1px solid #9E9E9E;
+    background-color: var(--mau-nen-khung);
+    border: 1px solid var(--mau-vien);
     padding: 24px;
     text-align: center;
     box-sizing: border-box;
 }
 
 .tieu-de {
-    background-color: #FFD9E6;
-    padding: 6px;
+    background-color: var(--mau-nen-tieu-de);
+    padding: 8px;
     margin: 0 0 16px 0;
-    color: #D40000;
-    font-size: 24px;
-    font-weight: normal;
+    color: var(--mau-do);
+    font-size: 1.5rem;
+    font-weight: bold;
 }
 
 .kho-xanh {
-    color: #0033CC;
+    color: var(--mau-xanh);
     font-style: italic;
+    line-height: 1.7;
 }
 
 .kho-do {
-    color: #D40000;
+    color: var(--mau-do);
     font-style: italic;
+    line-height: 1.7;
 }
 
 hr {
     width: 55%;
+    margin: 14px auto;
     border: none;
-    border-top: 1px solid #0033CC;
+    border-top: 1px solid var(--mau-xanh);
+}
+
+@media (max-width: 600px) {
+    .khung-tho {
+        padding: 16px;
+    }
+
+    .tieu-de {
+        font-size: 1.25rem;
+    }
 }
