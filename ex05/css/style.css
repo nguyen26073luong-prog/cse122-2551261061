@@ -1,18 +1,26 @@
+:root {
+    --mau-tieu-de: #C2185B;
+    --mau-nhan-nen: #FFC0CB;
+    --mau-ban-quyen: #0000EE;
+    --mau-chu: #222222;
+}
+
 body {
     margin: 0;
     padding: 32px 16px;
     background-color: #ffffff;
     font-family: Arial, Helvetica, sans-serif;
-    color: #222222;
+    color: var(--mau-chu);
 }
 
 .khung-trang {
     max-width: 780px;
+    width: 100%;
     margin: 0 auto;
 }
 
 h1 {
-    color: #C2185B;
+    color: var(--mau-tieu-de);
     font-size: 26px;
     text-align: center;
     margin: 0 0 22px;
@@ -34,7 +42,7 @@ h1 {
 
 .nhan-muc {
     display: inline-block;
-    background-color: #FFC0CB;
+    background-color: var(--mau-nhan-nen);
     color: #000000;
     font-weight: bold;
     font-size: 16px;
@@ -63,9 +71,20 @@ hr {
 }
 
 .ban-quyen {
-    color: #0000EE;
+    color: var(--mau-ban-quyen);
     text-decoration: underline;
     text-align: center;
     margin-top: 18px;
     font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .bo-cuc-2-cot {
+        grid-template-columns: 1fr;
+    }
+
+    .cot-trai img {
+        max-width: 240px;
+        margin: 0 auto;
+    }
 }
