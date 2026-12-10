@@ -1,13 +1,21 @@
+:root {
+    --nen-trang: #0f172a;
+    --nen-the: #1e293b;
+    --chu-chinh: #e2e8f0;
+    --chu-phu: #94a3b8;
+}
+
 body {
     margin: 0;
     padding: 36px 16px;
-    background-color: #0f172a;
-    color: #e2e8f0;
+    background-color: var(--nen-trang);
+    color: var(--chu-chinh);
     font-family: Arial, Helvetica, sans-serif;
 }
 
 .thu-vien {
     max-width: 1000px;
+    width: 100%;
     margin: 0 auto;
 }
 
@@ -24,7 +32,7 @@ header h1 {
 
 .mo-ta {
     margin: 0;
-    color: #94a3b8;
+    color: var(--chu-phu);
     font-size: 15px;
 }
 
@@ -36,10 +44,16 @@ header h1 {
 
 figure {
     margin: 0;
-    background-color: #1e293b;
+    background-color: var(--nen-the);
     border-radius: 10px;
     overflow: hidden;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+figure:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.5);
 }
 
 figure img {
@@ -47,12 +61,29 @@ figure img {
     height: 170px;
     object-fit: cover;
     display: block;
+    transition: transform 0.35s ease;
+}
+
+figure:hover img {
+    transform: scale(1.04);
 }
 
 figcaption {
     padding: 12px 14px;
     font-size: 14px;
     font-weight: 600;
-    color: #e2e8f0;
+    color: var(--chu-chinh);
     text-align: center;
+}
+
+@media (max-width: 900px) {
+    .luoi-anh {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .luoi-anh {
+        grid-template-columns: 1fr;
+    }
 }
