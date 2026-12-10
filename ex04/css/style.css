@@ -1,23 +1,31 @@
+:root {
+    --mau-xanh: #1565C0;
+    --mau-do: #C62828;
+    --mau-nen: #ffffff;
+    --mau-chu: #222222;
+    --font-chinh: Arial, Helvetica, sans-serif;
+}
+
 body {
     margin: 0;
     padding: 24px 16px;
-    background-color: #ffffff;
-    color: #222222;
-    font-family: "Times New Roman", Times, serif;
+    background-color: var(--mau-nen);
+    color: var(--mau-chu);
+    font-family: var(--font-chinh);
 }
 
 .bai-viet {
     max-width: 780px;
+    width: 100%;
     margin: 0 auto;
 }
 
 h1 {
-    color: #1565C0;
+    color: var(--mau-xanh);
     font-size: 26px;
     text-align: center;
     text-transform: uppercase;
     margin: 0 0 16px 0;
-    font-family: Arial, Helvetica, sans-serif;
 }
 
 h1 span {
@@ -27,24 +35,41 @@ h1 span {
     margin-top: 4px;
 }
 
+.khung-anh {
+    overflow: hidden;
+    border-radius: 8px;
+    margin: 16px 0;
+}
+
 .anh-banner {
     display: block;
     width: 100%;
     max-height: 280px;
     object-fit: cover;
     border-radius: 8px;
-    margin: 16px 0;
+    transition: transform 0.35s ease;
+}
+
+.anh-banner:hover {
+    transform: scale(1.02);
 }
 
 .tieu-de-phu {
-    clear: both;
-    background-color: #1565C0;
+    background-color: var(--mau-xanh);
     color: #ffffff;
     text-align: right;
     font-size: 0.95rem;
-    font-weight: normal;
     padding: 6px 14px;
     margin: 16px 0;
+}
+
+.tieu-de-phu::first-letter {
+    color: inherit;
+    font-size: inherit;
+    font-weight: normal;
+    float: none;
+    line-height: inherit;
+    padding: 0;
 }
 
 p {
@@ -54,10 +79,20 @@ p {
 }
 
 p::first-letter {
-    color: #C62828;
+    color: var(--mau-do);
     font-size: 3rem;
     font-weight: bold;
     float: left;
     line-height: 0.85;
     padding: 0.1rem 0.35rem 0;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 22px;
+    }
+
+    .anh-banner {
+        max-height: 210px;
+    }
 }
