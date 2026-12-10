@@ -1,19 +1,30 @@
+:root {
+    --mau-chinh: #0f766e;
+    --mau-chinh-dam: #0d645d;
+    --mau-nen: #f1f5f9;
+    --mau-chu: #1e293b;
+}
+
 body {
     margin: 0;
     min-height: 100vh;
     padding: 32px 16px;
-    background-color: #f1f5f9;
+    background-color: var(--mau-nen);
     font-family: Arial, Helvetica, sans-serif;
-    color: #1e293b;
+    color: var(--mau-chu);
     display: flex;
     justify-content: center;
     align-items: center;
     box-sizing: border-box;
 }
 
-.the-form {
+.khung-chinh {
     width: 100%;
     max-width: 660px;
+}
+
+.the-form {
+    width: 100%;
     background-color: #FFFFFF;
     border-radius: 12px;
     overflow: hidden;
@@ -21,7 +32,7 @@ body {
 }
 
 header {
-    background-color: #0f766e;
+    background-color: var(--mau-chinh);
     color: #FFFFFF;
     padding: 20px 26px;
 }
@@ -75,7 +86,7 @@ form {
 .nhom-nhap input:focus,
 .nhom-nhap select:focus,
 .nhom-nhap textarea:focus {
-    border-color: #0f766e;
+    border-color: var(--mau-chinh);
     box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
 }
 
@@ -99,15 +110,21 @@ button {
     font-size: 14px;
     font-weight: 600;
     cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:focus-visible {
+    outline: 3px solid rgba(15, 118, 110, 0.45);
+    outline-offset: 2px;
 }
 
 .nut-gui {
-    background-color: #0f766e;
+    background-color: var(--mau-chinh);
     color: #FFFFFF;
 }
 
 .nut-gui:hover {
-    background-color: #0d645d;
+    background-color: var(--mau-chinh-dam);
 }
 
 .nut-nhap-lai {
@@ -117,4 +134,22 @@ button {
 
 .nut-nhap-lai:hover {
     background-color: #cbd5e1;
+}
+
+.tb-gui {
+    margin: 14px 0 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--mau-chinh);
+}
+
+@media (max-width: 640px) {
+    .dong-2-cot {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    form {
+        padding: 20px;
+    }
 }
