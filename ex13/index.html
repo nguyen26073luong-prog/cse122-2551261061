@@ -3,24 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Đồng hồ số điện tử thời gian thực bằng JavaScript setInterval">
     <title>Đồng hồ số điện tử</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <main class="khung-dong-ho">
-        <div class="dong-ho">
-            <img id="gio-chuc" src="images/00.gif" alt="0">
-            <img id="gio-dv" src="images/00.gif" alt="0">
-            <img class="hai-cham" src="images/haicham.gif" alt=":">
-            <img id="phut-chuc" src="images/00.gif" alt="0">
-            <img id="phut-dv" src="images/00.gif" alt="0">
-            <img class="hai-cham" src="images/haicham.gif" alt=":">
-            <img id="giay-chuc" src="images/00.gif" alt="0">
-            <img id="giay-dv" src="images/00.gif" alt="0">
+        <div class="dong-ho" aria-label="Đồng hồ số thời gian thực">
+            <img id="gio-chuc" src="images/00.gif" alt="0" width="48" height="72">
+            <img id="gio-dv" src="images/00.gif" alt="0" width="48" height="72">
+            <img class="hai-cham" src="images/haicham.gif" alt=":" width="20" height="72">
+            <img id="phut-chuc" src="images/00.gif" alt="0" width="48" height="72">
+            <img id="phut-dv" src="images/00.gif" alt="0" width="48" height="72">
+            <img class="hai-cham" src="images/haicham.gif" alt=":" width="20" height="72">
+            <img id="giay-chuc" src="images/00.gif" alt="0" width="48" height="72">
+            <img id="giay-dv" src="images/00.gif" alt="0" width="48" height="72">
         </div>
 
         <div class="the-chao">
-            <p id="loi-chao">Chào buổi sáng</p>
+            <p id="loi-chao" aria-live="polite"></p>
         </div>
     </main>
 
