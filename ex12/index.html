@@ -3,19 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ứng dụng In lịch tờ bloc theo Ngày - Tháng - Năm bằng JavaScript">
     <title>In lịch tờ theo Ngày - Tháng - Năm</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <main class="khung-bai">
-        <div class="to-lich" id="ket-qua">
-            <div class="nam" id="hien-nam">2026</div>
-            <div class="thang" id="hien-thang">Tháng 12</div>
-            <div class="ngay" id="hien-ngay">06</div>
-            <div class="thu" id="hien-thu">Chủ Nhật</div>
+        <div class="to-lich" id="ket-qua" aria-live="polite">
+            <div class="nam" id="hien-nam">----</div>
+            <div class="thang" id="hien-thang">Tháng --</div>
+            <div class="ngay" id="hien-ngay">--</div>
+            <div class="thu" id="hien-thu">---</div>
         </div>
 
-        <p class="chao" id="loi-chao">Chào buổi tối!</p>
+        <p class="chao" id="loi-chao" aria-live="polite"></p>
 
         <form id="form-lich">
             <label for="nhap-ngay">Ngày</label>
@@ -29,6 +30,7 @@
 
             <button type="submit">In lịch</button>
         </form>
+        <p id="thong-bao-loi" class="loi-lich" role="alert"></p>
     </main>
 
     <script src="js/script.js"></script>

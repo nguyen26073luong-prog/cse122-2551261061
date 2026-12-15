@@ -1,3 +1,10 @@
+:root {
+    --mau-do: #C62828;
+    --mau-xanh: #1565C0;
+    --mau-xanh-dam: #0d47a1;
+    --mau-vien: #cccccc;
+}
+
 body {
     margin: 0;
     min-height: 100vh;
@@ -23,7 +30,7 @@ body {
 }
 
 .to-lich {
-    border: 1px solid #cccccc;
+    border: 1px solid var(--mau-vien);
     background-color: #ffffff;
     border-radius: 6px;
     padding: 18px 16px;
@@ -33,21 +40,21 @@ body {
 }
 
 .to-lich .nam {
-    color: #C62828;
+    color: var(--mau-do);
     font-size: 14px;
     font-weight: bold;
     margin-bottom: 4px;
 }
 
 .to-lich .thang {
-    color: #1565C0;
+    color: var(--mau-xanh);
     font-size: 18px;
     font-weight: bold;
     margin-bottom: 6px;
 }
 
 .to-lich .ngay {
-    color: #C62828;
+    color: var(--mau-do);
     font-size: 52px;
     font-weight: bold;
     line-height: 1.1;
@@ -55,7 +62,7 @@ body {
 }
 
 .to-lich .thu {
-    color: #1565C0;
+    color: var(--mau-xanh);
     font-size: 18px;
     font-weight: bold;
     margin-top: 6px;
@@ -63,15 +70,16 @@ body {
 }
 
 .chao {
-    color: #C62828;
+    color: var(--mau-do);
     font-size: 17px;
     font-style: italic;
     margin: 16px 0;
     font-weight: 600;
+    min-height: 22px;
 }
 
 #form-lich {
-    border: 2px solid #1565C0;
+    border: 2px solid var(--mau-xanh);
     border-radius: 8px;
     padding: 12px;
     display: flex;
@@ -85,7 +93,7 @@ body {
 #form-lich label {
     font-size: 13px;
     font-weight: bold;
-    color: #1565C0;
+    color: var(--mau-xanh);
 }
 
 #form-lich input {
@@ -102,7 +110,7 @@ body {
 }
 
 #form-lich button {
-    background-color: #1565C0;
+    background-color: var(--mau-xanh);
     color: #ffffff;
     border: none;
     border-radius: 4px;
@@ -113,5 +121,27 @@ body {
 }
 
 #form-lich button:hover {
-    background-color: #0d47a1;
+    background-color: var(--mau-xanh-dam);
+}
+
+.loi-lich {
+    color: var(--mau-do);
+    font-size: 13.5px;
+    font-weight: 600;
+    margin: 10px 0 0;
+    min-height: 18px;
+}
+
+@media (max-width: 480px) {
+    .khung-bai {
+        padding: 16px;
+    }
+
+    .to-lich .ngay {
+        font-size: 42px;
+    }
+
+    #form-lich button {
+        width: 100%;
+    }
 }

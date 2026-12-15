@@ -11,16 +11,21 @@ function capNhatLoiChao() {
 }
 
 function hienThiLich(ngay, thang, nam) {
+    const elLoi = document.getElementById("thong-bao-loi");
     const d = new Date(nam, thang - 1, ngay);
     if (
+        Number.isNaN(ngay) ||
+        Number.isNaN(thang) ||
+        Number.isNaN(nam) ||
         d.getFullYear() !== nam ||
         d.getMonth() !== thang - 1 ||
         d.getDate() !== ngay
     ) {
-        alert("Ngày tháng năm không hợp lệ!");
+        elLoi.textContent = "Ngày tháng năm không hợp lệ! Vui lòng kiểm tra lại.";
         return;
     }
 
+    elLoi.textContent = "";
     const thu = new Intl.DateTimeFormat("vi-VN", { weekday: "long" }).format(d);
     document.getElementById("hien-nam").textContent = nam;
     document.getElementById("hien-thang").textContent = "Tháng " + thang;
