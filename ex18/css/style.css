@@ -1,3 +1,10 @@
+:root {
+    --mau-cam: #E65100;
+    --mau-cam-nhat: #e67e22;
+    --mau-xanh: #2E7D32;
+    --nen-xanh: #f4fbf4;
+}
+
 body {
     margin: 0;
     padding: 32px 16px;
@@ -84,4 +91,18 @@ aside.huong-vi ul {
     column-gap: 32px;
     line-height: 1.85;
     font-size: 14.5px;
+}
+
+@media (max-width: 768px) {
+    .khung-bai {
+        padding: 20px;
+    }
+
+    .cot-bai {
+        grid-template-columns: 1fr;
+    }
+
+    aside.huong-vi ul {
+        columns: 1;
+    }
 }
