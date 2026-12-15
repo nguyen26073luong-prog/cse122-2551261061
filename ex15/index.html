@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ứng dụng Máy tính bỏ túi đơn giản bằng HTML, CSS Grid và JavaScript">
+    <title>Máy tính bỏ túi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="may-tinh">
+        <div class="man-hinh">
+            <div class="phep-tinh" id="phep-tinh">0</div>
+            <div class="ket-qua" id="ket-qua">0</div>
+        </div>
+
+        <div class="ban-phim" id="ban-phim">
+            <button type="button" class="nut xoa" data-action="clear">C</button>
+            <button type="button" class="nut phep" data-val="(">(</button>
+            <button type="button" class="nut phep" data-val=")">)</button>
+            <button type="button" class="nut phep" data-val="/">÷</button>
+
+            <button type="button" class="nut so" data-val="7">7</button>
+            <button type="button" class="nut so" data-val="8">8</button>
+            <button type="button" class="nut so" data-val="9">9</button>
+            <button type="button" class="nut phep" data-val="*">×</button>
+
+            <button type="button" class="nut so" data-val="4">4</button>
+            <button type="button" class="nut so" data-val="5">5</button>
+            <button type="button" class="nut so" data-val="6">6</button>
+            <button type="button" class="nut phep" data-val="-">−</button>
+
+            <button type="button" class="nut so" data-val="1">1</button>
+            <button type="button" class="nut so" data-val="2">2</button>
+            <button type="button" class="nut so" data-val="3">3</button>
+            <button type="button" class="nut phep" data-val="+">+</button>
+
+            <button type="button" class="nut so nut-0" data-val="0">0</button>
+            <button type="button" class="nut so" data-val=".">.</button>
+            <button type="button" class="nut bang" data-action="eval">=</button>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
