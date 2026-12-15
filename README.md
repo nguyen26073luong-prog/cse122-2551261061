@@ -59,9 +59,34 @@ Mở trực tiếp tệp `exNN/index.html` bằng trình duyệt Chrome hoặc E
 | [ex29](ex29/) | Bảng dữ liệu sinh viên & Phân trang (Bootstrap 5.3) |
 | [ex30](ex30/) | Bảng điều khiển quản trị Admin Dashboard |
 
-## Ảnh chụp màn hình
+## Cấu trúc thư mục
 
-*Hình minh họa: cấu trúc repository và danh sách bài tập hiển thị từ tệp README trên GitHub.*
+```text
+cse122-2551261061/
+├── .gitignore
+├── README.md
+├── ex01/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── ket-qua.png
+├── ex02/
+│   └── ...
+├── ex12/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       ├── Nen.gif
+│       └── ket-qua.png
+└── ex30/
+    └── ...
+```
 
 ## Tác giả & Liên hệ
 
