@@ -1,14 +1,20 @@
-# OS & Editor files
+# Operating system files
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Editor and IDE settings
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Logs & temporary files
-*.log
+# Temporary and backup files
 *.tmp
-temp/
-scratch/
+*.bak
+*~
+
+# Build and dependency output (not used by these exercises)
+node_modules/
+dist/
+*.log

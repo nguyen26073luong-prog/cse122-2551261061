@@ -1,53 +1,73 @@
-# CSE122 - Lập trình Web (`cse122-2551261061`)
+# CSE122 — Phát triển ứng dụng Web cơ bản
 
-Repository lưu trữ bài tập thực hành môn **Lập trình Web (CSE122)** — Trường Đại học Thủy lợi (TLU).
+Kho lưu trữ bài tập thực hành môn **Phát triển ứng dụng Web cơ bản (CSE122)** — Trường Đại học Thủy lợi (TLU). Mỗi bài tập nằm trong một thư mục riêng và có tệp `README.md` độc lập.
 
-## Cấu trúc thư mục
+## Mô tả
 
-Mỗi bài tập được tổ chức trong một thư mục riêng (`ex01/` – `ex30/`) theo quy chuẩn:
+30 bài tập được xây dựng theo lộ trình từ cơ bản đến nâng cao: bố cục văn bản và hình ảnh tĩnh, danh sách, bảng dữ liệu, điều hướng neo nội bộ, Flexbox, CSS Grid, biểu mẫu HTML5, thẻ `figure`, xử lý sự kiện DOM bằng JavaScript và giao diện Bootstrap 5.3.
 
-```text
-cse122-2551261061/
-├── .gitignore
-├── README.md
-├── ex01/
-│   ├── index.html
-│   └── css/
-│       └── style.css
-├── ex02/
-│   ├── index.html
-│   ├── css/
-│   │   └── style.css
-│   └── images/
-└── ...
+Quy chuẩn chung áp dụng cho từng thư mục bài tập:
+
+- Mỗi bài một thư mục: `exNN/index.html`, `exNN/css/style.css`, `exNN/js/script.js` (nếu có tương tác), `exNN/images/`.
+- Sử dụng đầy đủ thẻ ngữ nghĩa HTML5 (`main`, `header`, `nav`, `section`, `article`, `footer`).
+- Khai báo biến màu sắc trong `:root` và tái sử dụng qua `var()`.
+- Có `@media` responsive giúp hiển thị tốt trên cả máy tính và điện thoại.
+- Có tệp `README.md` gồm các mục: Mô tả, Cài đặt & Chạy, Hướng dẫn sử dụng, Ảnh chụp màn hình và Tác giả & Liên hệ.
+- Có tệp `.gitignore` loại bỏ tệp rác của hệ điều hành và trình soạn thảo.
+
+## Cài đặt & Chạy
+
+```bash
+git clone https://github.com/nguyen26073luong-prog/cse122-2551261061.git
+cd cse122-2551261061
 ```
 
-## Danh sách bài tập (Phần 1: Bài 01 – Bài 11)
+Mở trực tiếp tệp `exNN/index.html` bằng trình duyệt Chrome hoặc Edge, hoặc chạy qua **Live Server** trên VS Code.
 
-| Thư mục | Tên bài tập | Kỹ thuật chính |
-|---|---|---|
-| `ex01/` | Trang thơ “Bốn mùa” | HTML5 cơ bản, CSS Box Model, căn giữa, đường kẻ `<hr>` |
-| `ex02/` | Quảng cáo tour du lịch “Hành trình Trung Hoa” | Gradient nền, `float: right`, `text-shadow`, responsive |
-| `ex03/` | Trang giới thiệu Di sản Vịnh Hạ Long | Thẻ ngữ nghĩa `<article>`, Drop Cap `::first-letter`, `float` |
-| `ex04/` | Trang giới thiệu thành phố Đà Nẵng | Tiêu đề 2 dòng `<span>`, `object-fit: cover`, Drop Cap, `transform` |
-| `ex05/` | Trang giới thiệu Công ty Hoa tươi Nhân Ái | CSS Grid 2 cột, `list-style-type: square` & `circle` |
-| `ex06/` | Bảng danh sách “Các món ngon Hà Nội” | Bảng ngữ nghĩa `<table>`, `border-collapse`, `:nth-child(even)` |
-| `ex07/` | Chương trình khuyến mãi Double Rich | Dải tiêu đề kép, Grid 2 cột có vạch phân cách dọc |
-| `ex08/` | Cổng thông tin “Ai? Cái gì? Ở đâu?” | Sidebar menu cố định, liên kết neo nội bộ, `scroll-behavior: smooth` |
-| `ex09/` | Hồ sơ cá nhân trực tuyến (CV Online) | Grid 2 cột, avatar chữ tròn bằng CSS, thẻ kỹ năng viên thuốc |
-| `ex10/` | Biểu mẫu liên hệ khách hàng | HTML5 Form (`text`, `email`, `tel`, `select`, `textarea`, `checkbox`) |
-| `ex11/` | Thư viện ảnh danh thắng Việt Nam | `<figure>` / `<figcaption>`, Grid 3 cột trên nền tối |
+## Hướng dẫn sử dụng
 
-## Công nghệ sử dụng
+| Bài tập | Chủ đề |
+|---|---|
+| [ex01](ex01/) | Trang thơ “Bốn mùa” (`<br>`, `<hr>`) |
+| [ex02](ex02/) | Quảng cáo tour du lịch “Hành trình Trung Hoa” |
+| [ex03](ex03/) | Trang giới thiệu Di sản Vịnh Hạ Long (Drop Cap, `float`) |
+| [ex04](ex04/) | Trang giới thiệu Đà Nẵng (`<span>`, `<strong>`, `transform`) |
+| [ex05](ex05/) | Trang giới thiệu Công ty Hoa tươi Nhân Ái (Grid 2 cột) |
+| [ex06](ex06/) | Bảng danh sách “Các món ngon Hà Nội” |
+| [ex07](ex07/) | Trang khuyến mãi dầu gội Double Rich |
+| [ex08](ex08/) | Cổng thông tin chuyên mục “Ai? Cái gì? Ở đâu?” |
+| [ex09](ex09/) | Hồ sơ cá nhân trực tuyến (CV Online) |
+| [ex10](ex10/) | Biểu mẫu liên hệ khách hàng (HTML5 Form) |
+| [ex11](ex11/) | Thư viện ảnh danh thắng Việt Nam (`figure` / `figcaption`) |
+| [ex12](ex12/) | Ứng dụng In lịch tờ theo Ngày – Tháng – Năm |
+| [ex13](ex13/) | Đồng hồ số điện tử thời gian thực (`setInterval`) |
+| [ex14](ex14/) | Trang chuyên đề “6 Kỳ quan thiên nhiên Việt Nam” |
+| [ex15](ex15/) | Ứng dụng Máy tính bỏ túi đơn giản |
+| [ex16](ex16/) | Ứng dụng Quản lý danh sách việc cần làm (To-do List) |
+| [ex17](ex17/) | Kiểm tra dữ liệu biểu mẫu bằng JavaScript |
+| [ex18](ex18/) | Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột |
+| [ex19](ex19/) | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” |
+| [ex20](ex20/) | Phòng thí nghiệm hiệu ứng ảnh CSS3 & SVG Filter |
+| [ex21](ex21/) | Bố cục cổng thông tin 4 vùng (`grid-template-areas`) |
+| [ex22](ex22/) | Chuyển đổi giao diện Sáng / Tối (CSS Variables & JS) |
+| [ex23](ex23/) | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom |
+| [ex24](ex24/) | Bảng giá dịch vụ 3 gói chuyên nghiệp |
+| [ex25](ex25/) | Trang du lịch với Navbar & Grid (Bootstrap 5.3) |
+| [ex26](ex26/) | Form đăng ký CLB Lập trình Web (Bootstrap 5.3 + JS) |
+| [ex27](ex27/) | Trang sản phẩm du lịch Card, Modal & Accordion |
+| [ex28](ex28/) | Trình chiếu ảnh Carousel & Tabs (Bootstrap 5.3) |
+| [ex29](ex29/) | Bảng dữ liệu sinh viên & Phân trang (Bootstrap 5.3) |
+| [ex30](ex30/) | Bảng điều khiển quản trị Admin Dashboard |
 
-- **HTML5** ngữ nghĩa (`<header>`, `<main>`, `<article>`, `<section>`, `<aside>`, `<figure>`, `<footer>`)
-- **CSS3** (CSS Variables `:root`, Flexbox, CSS Grid, `@media` Responsive, `transform` & `transition`)
-- **JavaScript (ES6+)** & **Bootstrap 5.3** (cho các bài từ Bài 12 – Bài 30)
+## Ảnh chụp màn hình
 
-## Hướng dẫn xem bài
+*Hình minh họa: cấu trúc repository và danh sách bài tập hiển thị từ tệp README trên GitHub.*
 
-1. Clone repository về máy:
-   ```bash
-   git clone https://github.com/nguyen26073luong-prog/cse122-2551261061.git
-   ```
-2. Mở tệp `index.html` trong từng thư mục `exNN/` bằng trình duyệt (Chrome/Edge) hoặc dùng **Live Server** trong VS Code.
+## Tác giả & Liên hệ
+
+- **Họ và tên:** Lương Vũ Đức Nguyên
+- **Mã sinh viên:** 2551261061
+- **Email:** nguyen26073luong@gmail.com
+- **Trường:** Trường Đại học Thủy lợi (TLU)
+- **Học phần:** CSE122 — Phát triển ứng dụng Web cơ bản
+- **GitHub:** https://github.com/nguyen26073luong-prog
