@@ -42,3 +42,22 @@ function capNhat() {
         li.appendChild(oKiem);
         li.appendChild(ten);
         li.appendChild(nutXoa);
+        elDanhSach.appendChild(li);
+    });
+
+    const chuaXong = dsViec.filter(function (v) {
+        return !v.xong;
+    }).length;
+    elChanTrang.textContent = "Còn " + chuaXong + " việc chưa hoàn thành";
+}
+
+formViec.addEventListener("submit", function (e) {
+    e.preventDefault();
+    const noiDung = nhapViec.value.trim();
+    if (!noiDung) return;
+    dsViec.push({ ten: noiDung, xong: false });
+    nhapViec.value = "";
+    capNhat();
+});
+
+capNhat();
