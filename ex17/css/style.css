@@ -81,3 +81,39 @@ input.ok {
 
 .tb.loi {
     color: #dc2626;
+}
+
+.tb.ok {
+    color: #16a34a;
+}
+
+button[type="submit"] {
+    width: 100%;
+    background-color: #c2410c;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 6px;
+}
+
+button[type="submit"]:hover {
+    background-color: #9a3412;
+}
+
+.tb-chung {
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    color: var(--mau-ok);
+}
+
+@media (max-width: 520px) {
+    .the-dk {
+        padding: 20px;
+    }
+}
