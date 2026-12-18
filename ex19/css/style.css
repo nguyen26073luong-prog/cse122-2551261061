@@ -1,0 +1,20 @@
+:root {
+    --mau-vang: #C9A227;
+    --mau-cam: #E07B00;
+    --mau-do: #C62828;
+    --nen-trang: #fffbf2;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 36px 16px;
+    background-color: #fffbf2;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #2b2b2b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
