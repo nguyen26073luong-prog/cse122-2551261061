@@ -49,3 +49,54 @@ body {
     background: linear-gradient(90deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
     -webkit-background-clip: text;
     background-clip: text;
+    color: transparent;
+}
+
+.thanh-nut {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.thanh-nut button {
+    background-color: #2b3238;
+    color: #e2e8f0;
+    border: 1px solid #3d464f;
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-size: 13.5px;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.thanh-nut button:hover {
+    background-color: #3a434b;
+}
+
+.thanh-nut button.active {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* Các hiệu ứng CSS3 & SVG Filter */
+.fx-gray {
+    filter: grayscale(1);
+}
+
+.fx-xray {
+    filter: grayscale(1) invert(1) contrast(1.4);
+}
+
+.fx-invert {
+    filter: invert(1);
+}
+
+.fx-fliph {
+    transform: scaleX(-1);
+}
+
+.fx-flipv {
+    transform: scaleY(-1);
