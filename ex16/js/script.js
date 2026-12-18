@@ -20,3 +20,25 @@ function capNhat() {
         const oKiem = document.createElement("span");
         oKiem.className = "o-kiem";
 
+        const ten = document.createElement("span");
+        ten.className = "ten-viec";
+        ten.textContent = viec.ten;
+
+        const nutXoa = document.createElement("button");
+        nutXoa.type = "button";
+        nutXoa.className = "nut-xoa";
+        nutXoa.textContent = "Xoá";
+        nutXoa.addEventListener("click", function (e) {
+            e.stopPropagation();
+            dsViec.splice(idx, 1);
+            capNhat();
+        });
+
+        li.addEventListener("click", function () {
+            dsViec[idx].xong = !dsViec[idx].xong;
+            capNhat();
+        });
+
+        li.appendChild(oKiem);
+        li.appendChild(ten);
+        li.appendChild(nutXoa);
