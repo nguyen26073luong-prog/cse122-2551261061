@@ -118,3 +118,43 @@ li.done .o-kiem {
 }
 
 li.done .o-kiem::after {
+    content: "✓";
+}
+
+li.done .ten-viec {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+.nut-xoa {
+    background-color: #fde2e2;
+    color: #b91c1c;
+    border: none;
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.nut-xoa:hover {
+    background-color: #fecaca;
+}
+
+.chan-trang {
+    padding: 14px 24px;
+    font-size: 13.5px;
+    color: #6b7280;
+    background-color: #faf8ff;
+}
+
+@media (max-width: 520px) {
+    .thanh-nhap {
+        flex-direction: column;
+        padding: 14px 16px;
+    }
+
+    .danh-sach {
+        padding: 0 16px;
+    }
+}
