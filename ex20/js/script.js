@@ -6,3 +6,10 @@ thanhNut.addEventListener("click", function (e) {
     if (!btn) return;
 
     const activeBtn = thanhNut.querySelector("button.active");
+    if (activeBtn) {
+        activeBtn.classList.remove("active");
+    }
+    btn.classList.add("active");
+
+    anhMau.className = "fx-" + btn.dataset.fx;
+});
