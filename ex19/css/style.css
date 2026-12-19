@@ -59,3 +59,23 @@ h1 {
     text-align: justify;
     font-size: 14.5px;
 }
+
+.hop-noi-dung p:last-child {
+    margin-bottom: 0;
+}
+
+.nhan-do {
+    color: var(--mau-do);
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .khung-trang {
+        grid-template-columns: 1fr;
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
