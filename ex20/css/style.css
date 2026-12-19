@@ -100,3 +100,46 @@ body {
 
 .fx-flipv {
     transform: scaleY(-1);
+}
+
+.fx-glow {
+    filter: drop-shadow(0 0 18px rgba(255, 215, 0, 0.85));
+}
+
+.fx-shadow {
+    box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.7);
+}
+
+.fx-bold-shadow {
+    box-shadow: 12px 12px 24px rgba(0, 0, 0, 0.95);
+}
+
+.fx-drop-shadow {
+    filter: drop-shadow(10px 10px 10px rgba(13, 110, 253, 0.75));
+}
+
+.fx-blur {
+    filter: blur(4px);
+}
+
+.fx-wave {
+    filter: url(#song);
+}
+
+.fx-mask {
+    filter: brightness(0.45) contrast(1.6) saturate(1.5);
+}
+
+.fx-alpha {
+    opacity: 0.45;
+}
+
+@media (max-width: 560px) {
+    .khung-anh {
+        padding: 18px;
+    }
+
+    .chu-kim-loai {
+        font-size: 22px;
+    }
+}
