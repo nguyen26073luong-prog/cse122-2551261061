@@ -42,3 +42,46 @@ function kiemTraEmail() {
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val)) {
         return datTrangThai(email, document.getElementById("tb-email"), false, "Email không hợp lệ (thiếu tên miền)");
     }
+    return datTrangThai(email, document.getElementById("tb-email"), true, "");
+}
+
+function kiemTraMatKhau() {
+    const val = matKhau.value;
+    if (val.length < 6) {
+        return datTrangThai(matKhau, document.getElementById("tb-mat-khau"), false, "Mật khẩu phải có ít nhất 6 ký tự");
+    }
+    return datTrangThai(matKhau, document.getElementById("tb-mat-khau"), true, "");
+}
+
+function kiemTraXacNhan() {
+    const val = xacNhan.value;
+    if (!val) {
+        return datTrangThai(xacNhan, document.getElementById("tb-xac-nhan"), false, "Vui lòng xác nhận mật khẩu");
+    }
+    if (val !== matKhau.value) {
+        return datTrangThai(xacNhan, document.getElementById("tb-xac-nhan"), false, "Mật khẩu xác nhận không khớp");
+    }
+    return datTrangThai(xacNhan, document.getElementById("tb-xac-nhan"), true, "");
+}
+
+hoTen.addEventListener("input", kiemTraHoTen);
+email.addEventListener("input", kiemTraEmail);
+matKhau.addEventListener("input", function () {
+    kiemTraMatKhau();
+    if (xacNhan.value) kiemTraXacNhan();
+});
+xacNhan.addEventListener("input", kiemTraXacNhan);
+
+formDk.addEventListener("submit", function (e) {
+    e.preventDefault();
+    const ok1 = kiemTraHoTen();
+    const ok2 = kiemTraEmail();
+    const ok3 = kiemTraMatKhau();
+    const ok4 = kiemTraXacNhan();
+
+    if (ok1 && ok2 && ok3 && ok4) {
+        tbChung.textContent = "✓ Đăng ký tài khoản thành công!";
+    } else {
+        tbChung.textContent = "";
+    }
+});
