@@ -116,3 +116,43 @@ body {
     margin: 10px 0 6px;
 }
 
+.hop-bai .chao-mung {
+    color: #2E7D32;
+    font-weight: bold;
+    margin: 0;
+}
+
+.quang-cao {
+    grid-area: qc;
+    padding: 16px 12px;
+    background-color: #f9fafb;
+    border-left: 1px solid #eeeeee;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.qc-item {
+    text-align: center;
+    font-size: 12.5px;
+    color: #555555;
+}
+
+.qc-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+    margin-bottom: 4px;
+}
+
+@media (max-width: 768px) {
+    .cong-thong-tin {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+}
