@@ -6,3 +6,12 @@ function capNhatTrangThai() {
         trangThai.textContent = "Đây là giao diện ở chế độ TỐI (đang bật).";
     } else {
         trangThai.textContent = "Đây là giao diện ở chế độ SÁNG (đang bật).";
+    }
+}
+
+nutCheDo.addEventListener("click", function () {
+    document.body.classList.toggle("toi");
+    capNhatTrangThai();
+});
+
+capNhatTrangThai();
