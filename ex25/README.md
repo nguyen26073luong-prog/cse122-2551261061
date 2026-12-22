@@ -1,8 +1,8 @@
-# ex25 — Trang du lịch với Navbar & Grid (Bootstrap 5.3)
+# ex25 — Trang du lịch với Navbar & Grid (Bootstrap 6)
 
 ## Mô tả
 
-- Sử dụng Bootstrap 5.3 Navbar co giãn, Hero section, lưới 3 cột `.row.g-4` và footer tối.
+- Sử dụng Bootstrap 6 (`6.0.0-alpha.2`) Navbar co giãn với Drawer (`lg:navbar-expand`, `<dialog class="drawer drawer-end">`), khối Hero, lưới 3 cột `.row.g-7` + `.md:col-4` và footer nền đen `.bg-black`.
 
 ## Cài đặt & Chạy
 
@@ -15,7 +15,7 @@ Mở tệp `index.html` bằng trình duyệt Chrome hoặc Edge. Không cần c
 
 ## Hướng dẫn sử dụng
 
-1. Mở `index.html` và thu nhỏ trình duyệt để kiểm tra menu hamburger của Navbar và lưới thẻ.
+1. Mở `index.html` và thu nhỏ trình duyệt dưới 1024px để kiểm tra nút hamburger mở Drawer menu của Navbar và lưới thẻ.
 
 ## Ảnh chụp màn hình
 
