@@ -11,3 +11,16 @@ formClb.addEventListener("submit", function (e) {
     if (!hoTen || !maSv || !email || !camKet) {
         ketQua.innerHTML = '<div class="alert alert-danger mb-0">Vui lòng điền đầy đủ thông tin và xác nhận cam kết.</div>';
         return;
+    }
+
+    ketQua.innerHTML =
+        '<div class="alert alert-success mb-0">Đăng ký thành công cho sinh viên <strong>' +
+        hoTen +
+        "</strong> (" +
+        maSv +
+        ")!</div>";
+});
+
+formClb.addEventListener("reset", function () {
+    ketQua.innerHTML = "";
+});
