@@ -1,26 +1,27 @@
-const formClb = document.getElementById("form-clb");
-const ketQua = document.getElementById("ket-qua");
+const frmClb = document.getElementById("frmClb");
+const ketQua = document.getElementById("ketQua");
 
-formClb.addEventListener("submit", function (e) {
+frmClb.addEventListener("submit", function (e) {
     e.preventDefault();
-    const hoTen = document.getElementById("ho-ten").value.trim();
-    const maSv = document.getElementById("ma-sv").value.trim();
-    const email = document.getElementById("email").value.trim();
-    const camKet = document.getElementById("cam-ket").checked;
 
-    if (!hoTen || !maSv || !email || !camKet) {
-        ketQua.innerHTML = '<div class="alert alert-danger mb-0">Vui lòng điền đầy đủ thông tin và xác nhận cam kết.</div>';
+    if (!frmClb.checkValidity()) {
+        ketQua.classList.add("d-none");
+        ketQua.textContent = "";
+        frmClb.reportValidity();
         return;
     }
 
-    ketQua.innerHTML =
-        '<div class="alert alert-success mb-0">Đăng ký thành công cho sinh viên <strong>' +
-        hoTen +
-        "</strong> (" +
-        maSv +
-        ")!</div>";
+    const hoTen = document.getElementById("hoTen").value.trim();
+    const maSv = document.getElementById("maSv").value.trim();
+    const lop = document.getElementById("lop").value;
+    const knChecked = document.querySelector('input[name="kn"]:checked');
+    const kyNang = knChecked ? knChecked.value : "";
+
+    ketQua.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
+    ketQua.classList.remove("d-none");
 });
 
-formClb.addEventListener("reset", function () {
-    ketQua.innerHTML = "";
+frmClb.addEventListener("reset", function () {
+    ketQua.classList.add("d-none");
+    ketQua.textContent = "";
 });
