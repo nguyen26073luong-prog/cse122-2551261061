@@ -1,6 +1,8 @@
-.khung-trinh-chieu {
+.carousel-wrap {
     max-width: 900px;
 }
 
-.anh-slide {
+.slide-img {
     height: 360px;
+    object-fit: cover;
+}
