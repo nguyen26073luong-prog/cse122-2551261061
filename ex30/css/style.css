@@ -5,3 +5,6 @@
 
 .progress {
     --bs-progress-height: 6px;
+}
+
+@media (max-width: 768px) {
