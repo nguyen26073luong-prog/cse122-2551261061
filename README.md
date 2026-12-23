@@ -4,7 +4,7 @@ Kho lưu trữ bài tập thực hành môn **Phát triển ứng dụng Web cơ
 
 ## Mô tả
 
-30 bài tập được xây dựng theo lộ trình từ cơ bản đến nâng cao: bố cục văn bản và hình ảnh tĩnh, danh sách, bảng dữ liệu, điều hướng neo nội bộ, Flexbox, CSS Grid, biểu mẫu HTML5, thẻ `figure`, xử lý sự kiện DOM bằng JavaScript và giao diện Bootstrap 5.3.
+30 bài tập được xây dựng theo lộ trình từ cơ bản đến nâng cao: bố cục văn bản và hình ảnh tĩnh, danh sách, bảng dữ liệu, điều hướng neo nội bộ, Flexbox, CSS Grid, biểu mẫu HTML5, thẻ `figure`, xử lý sự kiện DOM bằng JavaScript và giao diện Bootstrap 6.
 
 Quy chuẩn chung áp dụng cho từng thư mục bài tập:
 
@@ -52,12 +52,12 @@ Mở trực tiếp tệp `exNN/index.html` bằng trình duyệt Chrome hoặc E
 | [ex22](ex22/) | Chuyển đổi giao diện Sáng / Tối (CSS Variables & JS) |
 | [ex23](ex23/) | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom |
 | [ex24](ex24/) | Bảng giá dịch vụ 3 gói chuyên nghiệp |
-| [ex25](ex25/) | Trang du lịch với Navbar & Grid (Bootstrap 5.3) |
-| [ex26](ex26/) | Form đăng ký CLB Lập trình Web (Bootstrap 5.3 + JS) |
-| [ex27](ex27/) | Trang sản phẩm du lịch Card, Modal & Accordion |
-| [ex28](ex28/) | Trình chiếu ảnh Carousel & Tabs (Bootstrap 5.3) |
-| [ex29](ex29/) | Bảng dữ liệu sinh viên & Phân trang (Bootstrap 5.3) |
-| [ex30](ex30/) | Bảng điều khiển quản trị Admin Dashboard |
+| [ex25](ex25/) | Trang du lịch với Navbar Drawer & Grid (Bootstrap 6) |
+| [ex26](ex26/) | Form đăng ký CLB Lập trình Web (Bootstrap 6 + JS) |
+| [ex27](ex27/) | Trang sản phẩm du lịch Card, Dialog & Accordion (Bootstrap 6) |
+| [ex28](ex28/) | Trình chiếu ảnh Carousel & Tabs (Bootstrap 6) |
+| [ex29](ex29/) | Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6) |
+| [ex30](ex30/) | Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6) |
 
 ## Cấu trúc thư mục
 
