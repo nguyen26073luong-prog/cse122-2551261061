@@ -1,4 +1,15 @@
+:root {
+    --card-img-height: 175px;
+    --card-img-height-mobile: 200px;
+}
+
 .card-img-top {
-    height: 175px;
+    height: var(--card-img-height);
     object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .card-img-top {
+        height: var(--card-img-height-mobile);
+    }
 }
