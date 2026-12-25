@@ -1,14 +1,20 @@
+:root {
+    --sidebar-width: 230px;
+    --sidebar-width-mobile: 100%;
+    --progress-height: 6px;
+}
+
 .sidebar {
-    width: 230px;
+    width: var(--sidebar-width);
     flex-shrink: 0;
 }
 
 .progress {
-    --bs-progress-height: 6px;
+    --bs-progress-height: var(--progress-height);
 }
 
 @media (max-width: 768px) {
     .sidebar {
-        width: 100%;
+        width: var(--sidebar-width-mobile);
     }
 }
