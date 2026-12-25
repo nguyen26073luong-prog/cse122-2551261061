@@ -18,22 +18,22 @@
                 <form id="frmClb" class="row g-5" data-bs-validate>
                     <div class="md:col-6 form-field">
                         <label for="hoTen" class="form-label fw-semibold">Họ và tên</label>
-                        <input type="text" class="form-control" id="hoTen" placeholder="Nguyễn Văn A" required>
+                        <input type="text" class="form-control" id="hoTen" name="hoTen" placeholder="Nguyễn Văn A" required>
                     </div>
 
                     <div class="md:col-6 form-field">
                         <label for="maSv" class="form-label fw-semibold">Mã sinh viên</label>
-                        <input type="text" class="form-control" id="maSv" placeholder="2251172001" required>
+                        <input type="text" class="form-control" id="maSv" name="maSv" placeholder="2251172001" required>
                     </div>
 
                     <div class="md:col-6 form-field">
                         <label for="email" class="form-label fw-semibold">Email</label>
-                        <input type="email" class="form-control" id="email" placeholder="sv@tlu.edu.vn" required>
+                        <input type="email" class="form-control" id="email" name="email" placeholder="sv@tlu.edu.vn" required>
                     </div>
 
                     <div class="md:col-6 form-field">
                         <label for="lop" class="form-label fw-semibold">Lớp</label>
-                        <select class="form-control" id="lop">
+                        <select class="form-control" id="lop" name="lop">
                             <option value="64KTPM1">64KTPM1</option>
                             <option value="64KTPM2">64KTPM2</option>
                             <option value="64CNTT1">64CNTT1</option>
@@ -41,8 +41,8 @@
                         </select>
                     </div>
 
-                    <div class="col-12 form-group">
-                        <label class="form-label fw-semibold">Kỹ năng yêu thích</label>
+                    <fieldset class="col-12 form-group">
+                        <legend class="form-label fw-semibold">Kỹ năng yêu thích</legend>
                         <div class="d-flex flex-wrap gap-7">
                             <div class="form-field">
                                 <input class="radio" type="radio" name="kn" id="knHtml" value="HTML5 / CSS3" checked>
@@ -57,15 +57,15 @@
                                 <label for="knBs">Bootstrap 6</label>
                             </div>
                         </div>
-                    </div>
+                    </fieldset>
 
                     <div class="col-12 form-field">
                         <label for="mucTieu" class="form-label fw-semibold">Mục tiêu tham gia</label>
-                        <textarea class="form-control" id="mucTieu" rows="3" placeholder="Giới thiệu ngắn gọn về bản thân..."></textarea>
+                        <textarea class="form-control" id="mucTieu" name="mucTieu" rows="3" placeholder="Giới thiệu ngắn gọn về bản thân..."></textarea>
                     </div>
 
                     <div class="col-12 form-field">
-                        <input class="check" type="checkbox" id="camKet" checked required>
+                        <input class="check" type="checkbox" id="camKet" name="camKet" checked required>
                         <label for="camKet">Tôi cam kết tham gia đầy đủ các buổi sinh hoạt CLB</label>
                     </div>
 
@@ -75,7 +75,7 @@
                     </div>
                 </form>
 
-                <div id="ketQua" class="alert theme-success mt-5 mb-0 d-none" role="alert"></div>
+                <div id="ketQua" class="alert theme-success mt-5 mb-0 d-none" role="alert" aria-live="polite"></div>
             </div>
         </div>
     </main>

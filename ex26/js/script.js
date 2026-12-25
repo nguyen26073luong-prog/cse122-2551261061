@@ -1,27 +1,46 @@
 const frmClb = document.getElementById("frmClb");
 const ketQua = document.getElementById("ketQua");
 
-frmClb.addEventListener("submit", function (e) {
-    e.preventDefault();
+function getRegistrationData(form) {
+    const formData = new FormData(form);
+    return {
+        hoTen: String(formData.get("hoTen") || "").trim(),
+        maSv: String(formData.get("maSv") || "").trim(),
+        lop: String(formData.get("lop") || ""),
+        kyNang: String(formData.get("kn") || "")
+    };
+}
+
+function formatSuccessMessage(data) {
+    return `Đăng ký thành công: ${data.hoTen} (${data.maSv} - ${data.lop}) | Kỹ năng: ${data.kyNang}`;
+}
+
+function showResult(message) {
+    ketQua.textContent = message;
+    ketQua.classList.remove("d-none");
+}
+
+function clearResult() {
+    ketQua.classList.add("d-none");
+    ketQua.textContent = "";
+}
+
+function handleSubmit(event) {
+    event.preventDefault();
 
     if (!frmClb.checkValidity()) {
-        ketQua.classList.add("d-none");
-        ketQua.textContent = "";
+        clearResult();
         frmClb.reportValidity();
         return;
     }
 
-    const hoTen = document.getElementById("hoTen").value.trim();
-    const maSv = document.getElementById("maSv").value.trim();
-    const lop = document.getElementById("lop").value;
-    const knChecked = document.querySelector('input[name="kn"]:checked');
-    const kyNang = knChecked ? knChecked.value : "";
+    const data = getRegistrationData(frmClb);
+    showResult(formatSuccessMessage(data));
+}
 
-    ketQua.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
-    ketQua.classList.remove("d-none");
-});
+function handleReset() {
+    clearResult();
+}
 
-frmClb.addEventListener("reset", function () {
-    ketQua.classList.add("d-none");
-    ketQua.textContent = "";
-});
+frmClb.addEventListener("submit", handleSubmit);
+frmClb.addEventListener("reset", handleReset);

@@ -1,3 +1,27 @@
+:root {
+    --club-card-max-width: 720px;
+    --club-color-border-accent: #198754;
+    --club-mobile-padding: 1rem;
+    --club-mobile-gap: 0.75rem;
+}
+
 .club-card {
-    max-width: 720px;
+    max-width: var(--club-card-max-width);
+}
+
+@media (max-width: 768px) {
+    .club-card .card-body {
+        padding: var(--club-mobile-padding);
+    }
+
+    .club-card .text-end {
+        display: flex;
+        flex-direction: column-reverse;
+        gap: var(--club-mobile-gap);
+    }
+
+    .club-card .text-end button {
+        width: 100%;
+        margin-inline-end: 0;
+    }
 }
