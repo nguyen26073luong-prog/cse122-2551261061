@@ -76,7 +76,7 @@
 
                 <nav aria-label="Phân trang kết quả" class="mt-5">
                     <ul class="pagination justify-content-center mb-0">
-                        <li class="page-item disabled"><a class="page-link" href="#">Trước</a></li>
+                        <li class="page-item disabled"><a class="page-link" href="#" aria-disabled="true" tabindex="-1">Trước</a></li>
                         <li class="page-item active"><a class="page-link" aria-current="page" href="#">1</a></li>
                         <li class="page-item"><a class="page-link" href="#">2</a></li>
                         <li class="page-item"><a class="page-link" href="#">3</a></li>
@@ -95,6 +95,18 @@
         const nextItem = pageItems[pageItems.length - 1];
         const numberItems = pageItems.slice(1, -1);
 
+        function setItemDisabled(item, disabled) {
+            const link = item.querySelector(".page-link");
+            item.classList.toggle("disabled", disabled);
+            if (disabled) {
+                link.setAttribute("aria-disabled", "true");
+                link.setAttribute("tabindex", "-1");
+            } else {
+                link.removeAttribute("aria-disabled");
+                link.removeAttribute("tabindex");
+            }
+        }
+
         function setActivePage(index) {
             numberItems.forEach((item, i) => {
                 const link = item.querySelector(".page-link");
@@ -106,8 +118,8 @@
                     link.removeAttribute("aria-current");
                 }
             });
-            prevItem.classList.toggle("disabled", index === 0);
-            nextItem.classList.toggle("disabled", index === numberItems.length - 1);
+            setItemDisabled(prevItem, index === 0);
+            setItemDisabled(nextItem, index === numberItems.length - 1);
         }
 
         pagination.addEventListener("click", (event) => {

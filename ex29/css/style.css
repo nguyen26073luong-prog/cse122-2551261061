@@ -1,4 +1,20 @@
+:root {
+    --table-font-size-mobile: 0.875rem;
+    --table-cell-padding-mobile: 0.5rem 0.625rem;
+}
+
 .table th,
 .table td {
     white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .table {
+        font-size: var(--table-font-size-mobile);
+    }
+
+    .table th,
+    .table td {
+        padding: var(--table-cell-padding-mobile);
+    }
 }
