@@ -1,8 +1,20 @@
+:root {
+    --carousel-max-width: 900px;
+    --slide-img-height: 360px;
+    --slide-img-height-mobile: 240px;
+}
+
 .carousel-wrap {
-    max-width: 900px;
+    max-width: var(--carousel-max-width);
 }
 
 .slide-img {
-    height: 360px;
+    height: var(--slide-img-height);
     object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .slide-img {
+        height: var(--slide-img-height-mobile);
+    }
 }
